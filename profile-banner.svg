@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Dasey Dang — Data Science and Human Behavior</title>
+  <desc id="desc">An editorial dark plum banner with ivory typography and an abstract visualization inspired by signals and human behavior.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#201520"/>
+      <stop offset="1" stop-color="#352438"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#d6a6d0" stop-opacity=".35"/>
+      <stop offset=".62" stop-color="#edb58b"/>
+      <stop offset="1" stop-color="#f3d4ad"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d4a0c5" opacity=".18"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="1198" height="348" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="350" fill="url(#bg)"/>
+    <rect x="722" width="478" height="350" fill="url(#grid)"/>
+    <path d="M0 0H1200" stroke="#eda98f" stroke-width="6"/>
+    <path d="M64 270H1136" stroke="#73536d" stroke-width="1"/>
+    <text x="64" y="66" fill="#edb58b" font-family="monospace" font-size="20" letter-spacing="3">RESEARCH / DATA / AI</text>
+    <text x="60" y="161" fill="#fff1e3" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="bold" letter-spacing="-3">Dasey Dang</text>
+    <text x="65" y="212" fill="#dec8dc" font-family="sans-serif" font-size="25">Data Science &amp; Human Behavior</text>
+    <text x="65" y="312" fill="#efdbdf" font-family="sans-serif" font-size="18">M.S. · UW–Madison</text>
+    <circle cx="289" cy="305" r="3" fill="#edb58b"/>
+    <text x="306" y="312" fill="#efdbdf" font-family="sans-serif" font-size="18">San Antonio, TX</text>
+    <text x="1136" y="312" fill="#edb58b" font-family="monospace" font-size="15" text-anchor="end">HUMANS BEHIND THE DATA</text>
+
+    <g transform="translate(750 32)">
+      <path d="M0 118H385 M0 52H385 M0 184H385" stroke="#9b7795" stroke-opacity=".23" stroke-dasharray="3 8" fill="none"/>
+      <path d="M0 118 C24 118 36 110 50 98 S78 150 100 117 S130 56 152 91 S180 199 202 125 S237 31 252 92 S280 161 300 116 S332 57 350 100 S372 122 385 118" stroke="#cba7cd" stroke-opacity=".32" stroke-width="2" fill="none"/>
+      <path d="M0 118 C24 118 35 126 50 129 S78 75 100 110 S130 193 152 141 S180 45 202 111 S237 197 252 124 S280 60 300 115 S332 175 350 127 S372 110 385 118" stroke="url(#signal)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <g fill="#edb58b">
+        <circle cx="50" cy="129" r="4"/><circle cx="100" cy="110" r="4"/><circle cx="152" cy="141" r="4"/><circle cx="202" cy="111" r="4"/><circle cx="252" cy="124" r="4"/><circle cx="300" cy="115" r="4"/><circle cx="350" cy="127" r="4"/>
+      </g>
+      <circle cx="252" cy="124" r="12" stroke="#edb58b" stroke-opacity=".55" fill="none">
+        <animate attributeName="r" values="8;16;8" dur="3s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".65;.12;.65" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M252 124V219" stroke="#edb58b" stroke-opacity=".45" stroke-dasharray="3 5"/>
+      <text x="385" y="220" fill="#cfb5cd" font-family="monospace" font-size="14" text-anchor="end">PATTERNS IN THE NOISE</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="348" rx="18" fill="none" stroke="#805d77" stroke-width="2"/>
+</svg>
