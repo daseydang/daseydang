@@ -1,57 +1,70 @@
-<!-- Add this file and profile-banner.svg to the root of a public repository named daseydang. -->
 <p align="center">
-  <img src="./profile-banner.svg" alt="Dasey Dang — Data Science &amp; Human Behavior. M.S., UW–Madison." width="100%"/>
+  <img src="assets/header.gif" width="100%" alt="Dasey Dang — Data Science × Human Behavior. Understanding people through data. M.S. UW–Madison." />
 </p>
 
 <p align="center">
-  <a href="https://github.com/daseydang/Resume"><b>Résumé</b></a>
-  &nbsp; / &nbsp;
-  <a href="#selected-work"><b>Selected work</b></a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/daseydang?tab=repositories"><b>Repositories</b></a>
-  <!-- Add your verified LinkedIn URL here when ready. -->
+  <a href="https://github.com/daseydang/Resume"><img src="assets/resume.svg" width="29%" alt="Résumé" /></a>
+  <a href="#selected-work"><img src="assets/research.svg" width="29%" alt="Research" /></a>
+  <a href="https://github.com/daseydang?tab=repositories"><img src="assets/repos.svg" width="29%" alt="Repositories" /></a>
+  <!-- Add your LinkedIn and email buttons once you confirm the URLs. -->
 </p>
 
 ## About me
 
-I'm a data scientist with a background in psychology, research, and applied machine learning. I recently completed my M.S. in Psychology: Data Science in Human Behavior at the University of Wisconsin–Madison.
+<p align="center">
+  <img src="assets/portrait.png" width="100%" alt="Dasey Dang's professional headshot. Science of people. Engineering insight." />
+</p>
 
-I'm interested in understanding why people do what they do, and using that understanding to build better technology. My work brings together behavioral research, statistical modeling, and computational methods, with a particular interest in music, digital platforms, personalization, and responsible AI.
+I'm a data scientist trained in psychology, statistical modeling, and applied machine learning. I earned my M.S. in Psychology: Data Science in Human Behavior at UW–Madison, after studying Psychology at Trinity University.
 
-I believe good data science is not just predictive. It should be interpretable, equitable, and accountable to the people whose data makes it possible.
+My work focuses on understanding people through data: how we learn, make decisions, and interact with technology. I'm especially interested in music, personalization, audience analytics, and human-centered AI.
+
+I advocate for equitable, transparent, and accountable use of AI and data. Technical performance matters, but so do the people represented in our datasets and affected by our models.
 
 ## Selected work
 
-| Project | Focus |
-| :--- | :--- |
-| **Carnegie Learning · Graduate capstone** | Analyzed student interaction and assessment data from MATHStream to investigate how early errors relate to subsequent assessment performance. Used statistical modeling and model evaluation to explore patterns in student learning. |
-| **Music &amp; psychology · Independent research** | Conducted an undergraduate independent research project at Trinity University exploring the intersection of music and human behavior. |
-| [**DAGE**](https://github.com/daseydang/DAGE) | Collaborative graduate data science class project. |
-| [**Résumé**](https://github.com/daseydang/Resume) | Professional background, research experience, and technical training. |
+<p align="center">
+  <img src="assets/carnegie.svg" width="100%" alt="Carnegie Learning graduate capstone: investigating how early errors relate to subsequent MATHStream assessment performance using regression and model evaluation." />
+</p>
 
-<!-- For the Carnegie Learning project, add a public case study link only if the partner approves sharing the material. -->
+My graduate capstone with **Carnegie Learning** examined relationships between early errors during lessons and subsequent assessment performance, with attention to how those patterns varied across lessons.
+
+<!-- Partner data and unpublished materials are not linked here. Add an approved public case study if available. -->
+
+<p align="center">
+  <img src="assets/music.svg" width="49%" alt="Independent music and psychology research at Trinity University." />
+  <a href="https://github.com/daseydang/DAGE"><img src="assets/dage.svg" width="49%" alt="DAGE — collaborative graduate data science class project." /></a>
+</p>
 
 ## Technical toolkit
 
-| Area | Tools &amp; methods |
+| Area | Tools & methods |
 | :--- | :--- |
-| **Programming &amp; analysis** | Python · R · Jupyter notebooks |
+| **Programming & data** | `Python` · `R` · `Jupyter` · `Git` |
 | **Machine learning** | Regression · Classification · Predictive modeling · Model evaluation |
-| **Research &amp; statistics** | Experimental design · Quantitative research · Behavioral analytics · Data visualization |
-| **Responsible AI** | AI ethics · Data privacy · Fairness · Human-centered evaluation |
-| **Workflow** | Git · GitHub · Reproducible analysis |
+| **Research & statistics** | Experimental design · Quantitative methods · Behavioral analytics · Data visualization |
+| **Responsible AI** | Fairness · Data privacy · AI ethics · Human-centered evaluation |
 
-## What I'm exploring
+## Where I'm headed
 
-- How music and digital experiences shape human behavior
-- Recommendation systems, personalization, and audience analytics
-- Human-centered machine learning and responsible AI development
+- Music, audience analytics, and recommendation systems
+- Applied machine learning and behavioral data science
+- Responsible AI development and evaluation
 
-## Education
+## Background
 
-**University of Wisconsin–Madison** · M.S. Psychology: Data Science in Human Behavior, 2026  
-**Trinity University** · Undergraduate degree in Psychology, 2025 · McNair Scholar
+| | |
+| :--- | :--- |
+| **University of Wisconsin–Madison** | M.S. Psychology: Data Science in Human Behavior · 2026 |
+| **Trinity University** | Undergraduate degree in Psychology · 2025 |
+| **McNair Scholar** | Independent research experience in music and psychology |
 
 ---
 
-<p align="center"><i>Open to opportunities in data science, applied AI, behavioral analytics, and research.</i></p>
+<p align="center">
+  <b>Open to opportunities in data science, applied AI, behavioral analytics, and research.</b>
+</p>
+<p align="center">
+  <a href="https://github.com/daseydang/Resume"><img src="assets/resume.svg" width="25%" alt="Résumé" /></a>
+  <a href="https://github.com/daseydang"><img src="assets/profile.svg" width="25%" alt="GitHub profile" /></a>
+</p>
