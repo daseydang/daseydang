@@ -1,17 +1,11 @@
-DASEY DANG / GITHUB PROFILE V2
+DASEY DANG / GITHUB PROFILE V4 (NO HEADSHOT)
 
-1. Unzip this package on your Mac.
-2. Open your public GitHub profile repository named daseydang/daseydang.
-3. Upload README.md and the ENTIRE assets folder to the root of that repository.
-   Keep the folder name and all filenames exactly as supplied.
-4. Commit your changes. Visit https://github.com/daseydang to see your profile.
+Unzip this package and copy README.md and the assets folder into your
+existing daseydang/daseydang GitHub repository. Replace the existing README.
+If you installed V2, delete these two old files from the repository:
+  assets/portrait.png
+  assets/portrait.svg
 
-Optional: scripts/generate_banner.py regenerates the animated banner;
-it requires Python 3 and Pillow. The already-generated GIF works without
-Python, JavaScript, or a GitHub Action. The static PNG is a spare fallback.
-Your headshot is framed in portrait.png; the editable source is portrait.svg.
-The original photograph has not been retouched.
-
-No LinkedIn or email address is included until confirmed. No Carnegie Learning
-partner files are exposed. Old profile-banner.svg can be removed from your
-repository once you confirm the new README renders.
+Then run git add -A, git commit, and git push from your repository folder.
+The animated GIF now has a new personal tagline and orbital signal animation.
+A Snoopy illustration appears at the end; project cards and toolkit are preserved. The optional generator script requires Python and Pillow.

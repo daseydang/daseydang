@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.gif" width="100%" alt="Dasey Dang — Data Science × Human Behavior. Understanding people through data. M.S. UW–Madison." />
+  <img src="assets/header.gif" width="100%" alt="Dasey Dang — Data science, with a human side. People, patterns and really good playlists. M.S. UW–Madison." />
 </p>
 
 <p align="center">
@@ -10,10 +10,6 @@
 </p>
 
 ## About me
-
-<p align="center">
-  <img src="assets/portrait.png" width="100%" alt="Dasey Dang's professional headshot. Science of people. Engineering insight." />
-</p>
 
 I'm a data scientist trained in psychology, statistical modeling, and applied machine learning. I earned my M.S. in Psychology: Data Science in Human Behavior at UW–Madison, after studying Psychology at Trinity University.
 
@@ -67,4 +63,8 @@ My graduate capstone with **Carnegie Learning** examined relationships between e
 <p align="center">
   <a href="https://github.com/daseydang/Resume"><img src="assets/resume.svg" width="25%" alt="Résumé" /></a>
   <a href="https://github.com/daseydang"><img src="assets/profile.svg" width="25%" alt="GitHub profile" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/snoopy-footer.svg" width="100%" alt="Thanks for stopping by! Snoopy with a laptop. Stay curious." />
 </p>
