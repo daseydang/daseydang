@@ -11,11 +11,7 @@
 
 ## About me
 
-I'm a data scientist trained in psychology, statistical modeling, and applied machine learning. I earned my M.S. in Psychology: Data Science in Human Behavior at UW–Madison, after studying Psychology at Trinity University.
-
-My work focuses on understanding people through data: how we learn, make decisions, and interact with technology. I'm especially interested in music, personalization, audience analytics, and human-centered AI.
-
-I advocate for equitable, transparent, and accountable use of AI and data. Technical performance matters, but so do the people represented in our datasets and affected by our models.
+Hi, I'm Dasey! :) I'm a psychology-trained data scientist with an M.S. in Psychology: Data Science in Human Behavior from UW–Madison. I love exploring why people do what they do, especially how we connect with music and technology, and using behavioral research, statistics, and machine learning to make sense of those patterns. I care just as much about how AI and data are used as what they can do, and I'm committed to equitable and ethical technology that serves the people behind the data.
 
 ## Selected work
 
@@ -65,6 +61,12 @@ My graduate capstone with **Carnegie Learning** examined relationships between e
   <a href="https://github.com/daseydang"><img src="assets/profile.svg" width="25%" alt="GitHub profile" /></a>
 </p>
 
+## Activity
+
 <p align="center">
-  <img src="assets/snoopy-footer.svg" width="100%" alt="Thanks for stopping by! Snoopy with a laptop. Stay curious." />
+  <img src="assets/activity.gif" width="100%" alt="Animated contribution pond showing visible GitHub contributions over the last 365 days; refreshes through GitHub Actions." />
+</p>
+
+<p align="center">
+  <img src="assets/snoopy-footer.svg" width="100%" alt="Thanks for stopping by! Snoopy with bubble tea. Stay curious." />
 </p>

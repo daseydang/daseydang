@@ -68,7 +68,7 @@ def koi(d,t,offset,colors,size=1):
     cx,cy=PW*.50,PH*.50
     rx,ry=54,38
     def point(k):
-        ang=a-k*.026*size
+        ang=a-k*.033*size
         x=cx+rx*cos(ang); y=cy+ry*sin(ang)
         # slight tail undulation, amplified away from the head
         s=k/25
@@ -77,7 +77,7 @@ def koi(d,t,offset,colors,size=1):
         return np.array([x,y])
     pts=np.array([point(k) for k in range(26)])
     tang=np.gradient(pts,axis=0);norm=np.column_stack((-tang[:,1],tang[:,0]));norm/=np.maximum(np.linalg.norm(norm,axis=1)[:,None],.001)
-    widths=np.array([2.5,4.2,5.9,7.0,7.8,8.1,8.3,8.2,8.0,7.6,7.3,6.8,6.5,6.1,5.6,5.2,4.9,4.5,4.0,3.6,3.2,2.8,2.4,2.1,1.7,1.4])*size
+    widths=np.array([2.6,4.3,5.3,5.9,6.3,6.5,6.6,6.5,6.3,6.1,5.9,5.6,5.3,5.0,4.7,4.3,4.0,3.7,3.4,3.1,2.8,2.5,2.1,1.9,1.6,1.35])*size
     L=pts+norm*widths[:,None];R=pts-norm*widths[:,None]
     def xy(arr):return [pt(*p) for p in arr]
     shadow=np.concatenate((L,R[::-1]))+np.array([3,3])
@@ -85,16 +85,16 @@ def koi(d,t,offset,colors,size=1):
     # Broad forked tail, in two gently fluttering lobes
     p=pts[-1];n=norm[-1];v=tang[-1]/max(np.linalg.norm(tang[-1]),.01)
     for side in [-1,1]:
-        tip=p+v*(11*size)+n*side*(8.5*size)+n*2*sin(t*5)
-        wing=[p-n*side*1.7,p+v*3+n*side*3,tip,p+v*9+n*side*3,p+v*5]
+        tip=p+v*(7.5*size)+n*side*(4.8*size)+n*1.3*sin(t*5)
+        wing=[p-n*side*1.4,p+v*2+n*side*2.7,p+v*5+n*side*(5.7*size),tip+n*side*1.3,tip+v*2.2,tip-n*side*1.8,p+v*5+n*side*1.2,p+v*3]
         d.polygon(xy(wing),fill=colors['fin'])
         d.line(xy([p+v*2,tip]),fill=colors['finsun'],width=1)
     # Transparent pectoral fins sit behind the head and body.
     i=6
     for side in [-1,1]:
         n=norm[i]*side; v=tang[i]/max(np.linalg.norm(tang[i]),.01);p=pts[i]
-        d.polygon(xy([p+n*5,p+n*(13*size)+v*(5+1.8*sin(t*4)),p+n*(9*size)+v*14,p+v*17+n*3]),fill=colors['fin'])
-        d.line(xy([p+n*5,p+n*10+v*6,p+v*13+n*8]),fill=colors['finsun'])
+        d.polygon(xy([p+n*5,p+n*(8.2*size)+v*(4+1.2*sin(t*4)),p+n*(7.1*size)+v*7,p+v*11+n*3]),fill=colors['fin'])
+        d.line(xy([p+n*5,p+n*7+v*4,p+v*8+n*5]),fill=colors['finsun'])
     # Underside and top color planes.
     d.polygon(xy(np.concatenate((L,R[::-1]))),fill=colors['shadow'])
     LL=pts+norm*(widths*.88)[:,None];RR=pts-norm*(widths*.77)[:,None]
@@ -113,7 +113,7 @@ def koi(d,t,offset,colors,size=1):
         d.point(pt(*p),fill=colors['highlight'])
     d.line(xy([pts[2],pts[3],pts[4]]),fill=colors['highlight'],width=2)
     for side in [-1,1]:
-        p=pts[2]+norm[2]*side*4.5
+        p=pts[2]+norm[2]*side*3.4
         ellipse(d,*p,1.1,1.1,'#273b4a')
     # Tiny barbels curve forward from the snout.
     p=pts[0];vf=-tang[0]/max(np.linalg.norm(tang[0]),.01)
@@ -135,7 +135,7 @@ for i in range(N):
     # Ripples around blooms and across the free surface.
     for j,(x,y,r) in enumerate([(30,20,14),(191,20,12),(25,124,10),(151,120,7),(72,40,4)]):
         ripple(q,x,y,r,(i/N+j*.23)%1)
-    koi(q,t,.35,gold,1.45);koi(q,t,pi+.35,coral,1.34)
+    koi(q,t,.35,gold,1.42);koi(q,t,pi+.35,coral,1.32)
     # A handful of surface sparkles pulse independently.
     for j,(x,y) in enumerate([(43,48),(162,16),(175,70),(78,115),(133,35),(120,130),(13,108)]):
         if sin(t*2+j*1.51)>.3:

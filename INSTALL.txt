@@ -1,11 +1,20 @@
-DASEY DANG / GITHUB PROFILE — KOI POND EDITION
+DASEY DANG / GITHUB PROFILE — KOI POND V2
 
-Unzip this package; copy README.md and the assets folder into the root of
-your existing daseydang/daseydang GitHub profile repository.
-If you installed V2, remove assets/portrait.png and assets/portrait.svg.
-Then run git add -A, git commit, and git push from the repository folder.
+Copy README.md, assets/, scripts/, and .github/ into the root of your
+profile repository; replace earlier copies. On Mac, press Command+Shift+.
+to show the hidden .github folder in Finder. Delete any old portrait files.
+Run git add ., git commit, git push.
 
-The banner is an original looping GIF with pixel-art koi, lily pads and
-water animation. All supporting cards use its blue-green palette.
-The optional source script requires Python 3, Pillow and NumPy.
-No headshot is included. Snoopy remains at the end of the README.
+The workflow is triggered by a push of the workflow or activity script,
+runs once a day (08:17 UTC), and can be run manually in the Actions tab:
+Update contribution pond > Run workflow. It uses the automatic repository-
+scoped token to query GitHub's visible contribution calendar, then commits
+only assets/activity.gif. Permissions: contents: write. No extra secret
+is necessary in the normal case. If the automatic token cannot access the
+GraphQL user contribution calendar or cannot push, the workflow will fail
+visibly and leave the previous image intact; check Actions logs and repo
+settings before adding credentials. The initial image is clearly marked
+as pending. The native GitHub graph remains unchanged.
+
+After the workflow commits an update, run git pull --rebase before
+your next local change/push. All project cards remain included.
