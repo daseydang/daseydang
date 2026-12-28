@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="175" viewBox="0 0 1100 175" role="img" aria-label="Thanks for stopping by! A little Snoopy sits with a laptop.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#231627"/><stop offset="1" stop-color="#362239"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142a38"/><stop offset="1" stop-color="#213b4b"/></linearGradient>
   </defs>
-  <rect x="1" y="1" width="1098" height="173" rx="17" fill="url(#bg)" stroke="#895d84" stroke-width="2"/>
+  <rect x="1" y="1" width="1098" height="173" rx="17" fill="url(#bg)" stroke="#628a99" stroke-width="2"/>
   <path d="M40 31h85" stroke="#ffbf99" stroke-width="3"/>
   <text x="40" y="82" fill="#fff1e5" font-family="Georgia, serif" font-size="43">Thanks for stopping by!</text>
-  <text x="42" y="121" fill="#d9bddb" font-family="Arial, sans-serif" font-size="23">Stay curious. Keep learning. See you around.</text>
+  <text x="42" y="121" fill="#b8d1dc" font-family="Arial, sans-serif" font-size="23">Stay curious. Keep learning. See you around.</text>
   <g transform="translate(760 12)" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M4 145H284" stroke="#886181" stroke-width="1.5"/>
+    <path d="M4 145H284" stroke="#628a99" stroke-width="1.5"/>
     <!-- Original vector illustration of Snoopy, taking a little break at a laptop. -->
     <path d="M194 113q29-10 34 3q-14 7-35 9" fill="#f7f1e9" stroke="#1a141b" stroke-width="3"/>
     <path d="M152 78q25 2 36 17q15 22 4 40q-12 12-34 4q-15 4-25-4q-5-6 3-12l7-20z" fill="#fffaf0" stroke="#1a141b" stroke-width="3.5"/>
@@ -21,11 +21,11 @@
     <path d="M95 76q7 5 13-1" fill="none" stroke="#211b24" stroke-width="2.8"/>
     <path d="M144 102q-8 7-15 18q-15-8-26 1q-6 7 4 10q15 5 30-3q9-5 16-12" fill="#fffaf0" stroke="#1a141b" stroke-width="3"/>
     <!-- Laptop in front of the beagle. -->
-    <path d="M14 106h77l19 37H35z" fill="#c5a3c8" stroke="#1a141b" stroke-width="3.5"/>
+    <path d="M14 106h77l19 37H35z" fill="#80aab8" stroke="#1a141b" stroke-width="3.5"/>
     <path d="M35 143h100v4H33z" fill="#edb38f" stroke="#1a141b" stroke-width="2.6"/>
     <path d="M59 119q-9-7-9 2q0 6 12 12q10-10 8-15q-2-6-11 1z" fill="#ffeedb" stroke="none"/>
     <path d="M237 40v20M227 50h20M263 75v12M257 81h12M221 16v10M216 21h10" fill="none" stroke="#ffbf99" stroke-width="2"/>
-    <circle cx="257" cy="36" r="2.5" fill="#dfa5e3" stroke="none"/>
+    <circle cx="257" cy="36" r="2.5" fill="#abd4c6" stroke="none"/>
   </g>
-  <path d="M688 27v120" stroke="#684361" stroke-width="1"/>
+  <path d="M688 27v120" stroke="#406274" stroke-width="1"/>
 </svg>

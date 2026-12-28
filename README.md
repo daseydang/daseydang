@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.gif" width="100%" alt="Dasey Dang — Data science, with a human side. People, patterns and really good playlists. M.S. UW–Madison." />
+  <img src="assets/header.gif" width="100%" alt="Dasey Dang — Data science, with a human side. People, patterns and really good playlists. M.S. UW–Madison. Animated illustrated koi pond with swimming fish, rippling water, and lily pads." />
 </p>
 
 <p align="center">

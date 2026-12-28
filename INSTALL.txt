@@ -1,11 +1,11 @@
-DASEY DANG / GITHUB PROFILE V4 (NO HEADSHOT)
+DASEY DANG / GITHUB PROFILE — KOI POND EDITION
 
-Unzip this package and copy README.md and the assets folder into your
-existing daseydang/daseydang GitHub repository. Replace the existing README.
-If you installed V2, delete these two old files from the repository:
-  assets/portrait.png
-  assets/portrait.svg
+Unzip this package; copy README.md and the assets folder into the root of
+your existing daseydang/daseydang GitHub profile repository.
+If you installed V2, remove assets/portrait.png and assets/portrait.svg.
+Then run git add -A, git commit, and git push from the repository folder.
 
-Then run git add -A, git commit, and git push from your repository folder.
-The animated GIF now has a new personal tagline and orbital signal animation.
-A Snoopy illustration appears at the end; project cards and toolkit are preserved. The optional generator script requires Python and Pillow.
+The banner is an original looping GIF with pixel-art koi, lily pads and
+water animation. All supporting cards use its blue-green palette.
+The optional source script requires Python 3, Pillow and NumPy.
+No headshot is included. Snoopy remains at the end of the README.
